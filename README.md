@@ -104,8 +104,8 @@ GreenTravel-Capstone/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd GreenTravel-Capstone
+git clone https://github.com/rish10dev/GreenTravel-Capstone-Summer-Analytics-2026.git
+cd GreenTravel-Capstone-Summer-Analytics-2026
 ```
 
 ### 2. Create a virtual environment (optional but recommended)
